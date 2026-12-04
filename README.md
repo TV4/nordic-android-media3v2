@@ -12,6 +12,12 @@ Remove the fork again once an upstream release contains them.
   video drift apart on live streams, which freezes the video. Backport of upstream commit
   [3b094b94bf](https://github.com/androidx/media/commit/3b094b94bf754b068add8390d6276b266c57cc46).
 
+* Report audio position discontinuities when playout reaches them, so the playback position no
+  longer freezes after a backwards timestamp jump
+  ([androidx/media#3067](https://github.com/androidx/media/issues/3067)). Backport of upstream
+  commit
+  [26b65a923a](https://github.com/androidx/media/commit/26b65a923ae67eeaa8eb9fc5dba2b439716bd67f).
+
 The earlier 1.9.1 fork also had `Timeline.getAdGroupMediaItems` and a subtitle cue fix
 (NPLAY-363). They are not part of this version.
 
